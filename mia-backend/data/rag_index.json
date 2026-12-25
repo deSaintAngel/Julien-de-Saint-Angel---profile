@@ -217,15 +217,6 @@
       "embedding": []
     },
     {
-      "id": "corpus_fondamental.txt_chunk_24",
-      "text": "## Q4. Aménagements RQTH\nJulien est reconnu RQTH. Il a besoin d’un environnement sain, calme, stable, avec prise en compte de la fatigabilité. Pour plus de détails, il est possible de le contacter via le formulaire de contact sur son site web.",
-      "source_file": "corpus_fondamental.txt",
-      "header": "Q4. Aménagements RQTH",
-      "keywords": "",
-      "chunk_index": 24,
-      "embedding": []
-    },
-    {
       "id": "corpus_fondamental.txt_chunk_25",
       "text": "## Q7. Management\nJulien ne souhaite pas évoluer vers le management. Il préfère se concentrer sur la mission, la résolution de problèmes techniques complexes et l’expertise technique.",
       "source_file": "corpus_fondamental.txt",
@@ -295,15 +286,6 @@
       "header": "Personnes de référence",
       "keywords": "",
       "chunk_index": 32,
-      "embedding": []
-    },
-    {
-      "id": "corpus_fondamental.txt_chunk_33",
-      "text": "## Besoins RQTH\nJulien est reconnu RQTH. Il a besoin d’un environnement sain, calme, stable, avec prise en compte de la fatigabilité. Pour plus de détails, il est possible de le contacter via le formulaire de contact sur son site web.",
-      "source_file": "corpus_fondamental.txt",
-      "header": "Besoins RQTH",
-      "keywords": "",
-      "chunk_index": 33,
       "embedding": []
     },
     {
@@ -637,15 +619,6 @@
       "header": "[Info] Cadre académique et encadrement de la thèse",
       "keywords": "cadre, université, La Rochelle, laboratoire MIA, école doctorale Euclide, soutenance, 4 juillet 2025, directeur, Saint-Jean, Choquet, rapporteurs, jury, encadrement.",
       "chunk_index": 18,
-      "embedding": []
-    },
-    {
-      "id": "these.txt_chunk_19",
-      "text": "## [Info sensible - uniquement si demandé] Durée de la thèse et statut de travailleur handicapé\nNote à usage interne : ces informations ne doivent être fournies que si l'utilisateur pose explicitement la question sur la durée de la thèse, ou sur le handicap, ou demande de justifier une durée supérieure à 3 ans. Ne jamais les mentionner spontanément. — La thèse de Julien a duré 4 ans et 8 mois. Ce temps supérieur aux 3 ans habituels s'explique par un statut reconnu de travailleur handicapé (RQTH/MDPH) : un prolongement a été accordé dans le cadre d'une thèse handicap.\nMots-clés : durée thèse, combien de temps, temps de thèse, pourquoi 4 ans, plus de 3 ans, prolongement, handicap, RQTH, MDPH, travailleur handicapé, justifier la durée.",
-      "source_file": "these.txt",
-      "header": "[Info sensible - uniquement si demandé] Durée de la thèse et statut de travailleur handicapé",
-      "keywords": "durée thèse, combien de temps, temps de thèse, pourquoi 4 ans, plus de 3 ans, prolongement, handicap, RQTH, MDPH, travailleur handicapé, justifier la durée.",
-      "chunk_index": 19,
       "embedding": []
     },
     {

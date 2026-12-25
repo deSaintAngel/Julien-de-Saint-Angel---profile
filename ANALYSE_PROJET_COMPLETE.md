@@ -93,7 +93,7 @@ Julien-de-Saint-Angel-profile/
 
 **Environnement (.env) :**
 - ✅ `GEMINI_API_KEY` : Configurée
-- ✅ `BACKEND_API_KEY` : Configurée (6a6cd4e...)
+- ✅ `BACKEND_API_KEY` : Configurée
 - ✅ `JWT_SECRET` : Configurée
 - ✅ `ADSENSE_CLIENT_ID` : ca-pub-5215342224838884
 - ✅ `PORT` : 3000
@@ -240,9 +240,9 @@ Julien-de-Saint-Angel-profile/
 ## 📞 INFORMATIONS CLÉS
 
 **APIs configurées :**
-- Gemini API Key : AIzaSyA...KtDVKo
-- Backend API Key : 6a6cd4e...7a0ae1f
-- JWT Secret : 41834c5...64a6c4d2
+- Gemini API Key : configurée (valeur non publiée)
+- Backend API Key : configurée (valeur non publiée)
+- JWT Secret : configurée (valeur non publiée)
 - AdSense Client : ca-pub-5215342224838884
 
 **URLs :**

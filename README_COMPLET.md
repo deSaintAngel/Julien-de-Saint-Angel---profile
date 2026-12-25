@@ -82,9 +82,9 @@ npm start
 
 3. **Configurer les variables d'environnement**
    ```
-   GEMINI_API_KEY=AIzaSyAYhQHboDOkvo2zwDkAZC5qIXYcxKtDVKo
-   BACKEND_API_KEY=6a6cd4e5f3b8a72d9e1c4f8b2a7d3e9f1c5a8b4d7e2f9a6c3b8d1e5f7a0ae1f
-   JWT_SECRET=41834c5f2b9e7a3d6c1f4b8e5a2d7f9c3b6a1e4d8f2c5a9b7e3d6f1a4c8b2e5d
+   GEMINI_API_KEY=A_RENSEIGNER
+   BACKEND_API_KEY=A_RENSEIGNER
+   JWT_SECRET=A_RENSEIGNER
    ADSENSE_CLIENT_ID=ca-pub-5215342224838884
    PORT=3000
    NODE_ENV=production
@@ -174,9 +174,9 @@ npm start
 
 ### Backend (`.env`)
 ```env
-GEMINI_API_KEY=AIzaSyAYhQHboDOkvo2zwDkAZC5qIXYcxKtDVKo
-BACKEND_API_KEY=6a6cd4e5f3b8a72d9e1c4f8b2a7d3e9f1c5a8b4d7e2f9a6c3b8d1e5f7a0ae1f
-JWT_SECRET=41834c5f2b9e7a3d6c1f4b8e5a2d7f9c3b6a1e4d8f2c5a9b7e3d6f1a4c8b2e5d
+GEMINI_API_KEY=A_RENSEIGNER
+BACKEND_API_KEY=A_RENSEIGNER
+JWT_SECRET=A_RENSEIGNER
 ADSENSE_CLIENT_ID=ca-pub-5215342224838884
 PORT=3000
 NODE_ENV=development
@@ -187,7 +187,7 @@ ALLOWED_ORIGINS=https://desaintangel.github.io,http://localhost:8080
 ```javascript
 const BACKEND_URL = 'http://localhost:3000'; // Local
 // const BACKEND_URL = 'https://mia-backend-xxx.onrender.com'; // Production
-const BACKEND_API_KEY = '6a6cd4e5f3b8a72d9e1c4f8b2a7d3e9f1c5a8b4d7e2f9a6c3b8d1e5f7a0ae1f';
+const BACKEND_API_KEY = 'A_RENSEIGNER';
 ```
 
 ### Paramètres système

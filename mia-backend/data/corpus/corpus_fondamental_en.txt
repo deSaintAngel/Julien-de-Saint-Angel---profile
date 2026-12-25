@@ -38,7 +38,7 @@ Yes, Julien is reliable and has strong scientific and technical skills.
 Julien was a secondary school teacher. He has never supervised university-level students.
 
 ## HR - Stress and Deadlines Management
-Julien is very organized and anticipates obstacles through rigorous planning. His RQTH status allows him to adapt his work environment to better manage stress and fatigue.
+Julien is very organized and anticipates obstacles through rigorous planning.
 
 ## HR - International Collaboration
 Julien has never collaborated internationally.
@@ -78,9 +78,6 @@ To contact Julien, use the email provided in the CV or the contact form on his w
 
 # Fundamental Corpus for Mia — 1:1 Certification Version
 
-## Q4. RQTH Accommodations
-Julien is recognized as RQTH. He needs a healthy, calm, stable environment, with consideration for fatigue. For more details, he can be contacted via the contact form on his website.
-
 ## Q7. Management
 Julien does not wish to move into management. He prefers to focus on the mission, solving complex technical problems, and technical expertise.
 
@@ -113,9 +110,6 @@ The thesis includes a significant theoretical component, notably:
 ## Reference Persons
 - Prof. Catherine Choquet (MIA lab director)
 - Christophe Saint-Jean (thesis advisor)
-
-## RQTH Needs
-Julien is recognized as RQTH. He needs a healthy, calm, stable environment, with consideration for fatigue. For more details, he can be contacted via the contact form on his website.
 
 ## Technical Preference / Management
 Julien does not wish to move into management. He prefers to focus on the mission, solving complex technical problems, and technical expertise.

@@ -79,9 +79,6 @@ Pour contacter Julien, utilisez l'email indiqué dans le CV ou le formulaire de 
 
 # Corpus fondamental pour Mia — version 1:1 certification
 
-## Q4. Aménagements RQTH
-Julien est reconnu RQTH. Il a besoin d’un environnement sain, calme, stable, avec prise en compte de la fatigabilité. Pour plus de détails, il est possible de le contacter via le formulaire de contact sur son site web.
-
 ## Q7. Management
 Julien ne souhaite pas évoluer vers le management. Il préfère se concentrer sur la mission, la résolution de problèmes techniques complexes et l’expertise technique.
 
@@ -114,10 +111,6 @@ La thèse comporte une part importante d'étude théorique, notamment :
 ## Personnes de référence
 - Pr. Catherine Choquet (directrice du laboratoire MIA)
 - Christophe Saint-Jean (directeur de thèse)
-
-
-## Besoins RQTH
-Julien est reconnu RQTH. Il a besoin d’un environnement sain, calme, stable, avec prise en compte de la fatigabilité. Pour plus de détails, il est possible de le contacter via le formulaire de contact sur son site web.
 
 
 ## Préférence technique / Management

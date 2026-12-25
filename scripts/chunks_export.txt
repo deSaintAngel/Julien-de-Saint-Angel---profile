@@ -895,7 +895,7 @@ Julien a été enseignant fonctionnaire au lycée (secondaire). Il n'a jamais en
 
 --- CHUNK corpus_fondamental.txt_chunk_15 ---
 ## RH - Gestion de la pression et délais
-Julien est très organisé et anticipe les obstacles grâce à une planification rigoureuse. Son statut RQTH lui permet d'adapter son environnement de travail pour mieux gérer la pression et la fatigabilité.
+Julien est très organisé et anticipe les obstacles grâce à une planification rigoureuse.
 
 --- CHUNK corpus_fondamental.txt_chunk_16 ---
 ## RH - Collaboration internationale
@@ -949,8 +949,7 @@ Pour contacter Julien, utilisez l'email indiqué dans le CV ou le formulaire de 
 # Corpus fondamental pour Mia — version 1:1 certification
 
 --- CHUNK corpus_fondamental.txt_chunk_29 ---
-## Q4. Aménagements RQTH
-Julien est reconnu RQTH. Il a besoin d’un environnement sain, calme, stable, avec prise en compte de la fatigabilité. Pour plus de détails, il est possible de le contacter via le formulaire de contact sur son site web.
+
 
 --- CHUNK corpus_fondamental.txt_chunk_30 ---
 ## Q7. Management
@@ -1009,8 +1008,7 @@ La thèse comporte une part importante d'étude théorique, notamment :
 - Christophe Saint-Jean (directeur de thèse)
 
 --- CHUNK corpus_fondamental.txt_chunk_46 ---
-## Besoins RQTH
-Julien est reconnu RQTH. Il a besoin d’un environnement sain, calme, stable, avec prise en compte de la fatigabilité. Pour plus de détails, il est possible de le contacter via le formulaire de contact sur son site web.
+
 
 --- CHUNK corpus_fondamental.txt_chunk_47 ---
 ## Préférence technique / Management

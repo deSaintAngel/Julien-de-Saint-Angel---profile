@@ -101,7 +101,7 @@
     },
     {
       "id": "corpus_fondamental_en.txt_chunk_11",
-      "text": "## HR - Stress and Deadlines Management\nJulien is very organized and anticipates obstacles through rigorous planning. His RQTH status allows him to adapt his work environment to better manage stress and fatigue.",
+      "text": "## HR - Stress and Deadlines Management\nJulien is very organized and anticipates obstacles through rigorous planning.",
       "source_file": "corpus_fondamental_en.txt",
       "header": "HR - Stress and Deadlines Management",
       "keywords": "",
@@ -217,15 +217,6 @@
       "embedding": []
     },
     {
-      "id": "corpus_fondamental_en.txt_chunk_24",
-      "text": "## Q4. RQTH Accommodations\nJulien is recognized as RQTH. He needs a healthy, calm, stable environment, with consideration for fatigue. For more details, he can be contacted via the contact form on his website.",
-      "source_file": "corpus_fondamental_en.txt",
-      "header": "Q4. RQTH Accommodations",
-      "keywords": "",
-      "chunk_index": 24,
-      "embedding": []
-    },
-    {
       "id": "corpus_fondamental_en.txt_chunk_25",
       "text": "## Q7. Management\nJulien does not wish to move into management. He prefers to focus on the mission, solving complex technical problems, and technical expertise.",
       "source_file": "corpus_fondamental_en.txt",
@@ -295,15 +286,6 @@
       "header": "Reference Persons",
       "keywords": "",
       "chunk_index": 32,
-      "embedding": []
-    },
-    {
-      "id": "corpus_fondamental_en.txt_chunk_33",
-      "text": "## RQTH Needs\nJulien is recognized as RQTH. He needs a healthy, calm, stable environment, with consideration for fatigue. For more details, he can be contacted via the contact form on his website.",
-      "source_file": "corpus_fondamental_en.txt",
-      "header": "RQTH Needs",
-      "keywords": "",
-      "chunk_index": 33,
       "embedding": []
     },
     {
@@ -628,15 +610,6 @@
       "header": "[Info] Academic context and supervision",
       "keywords": "context, university, La Rochelle, MIA laboratory, Euclide doctoral school, defense, 4 July 2025, supervisor, Saint-Jean, Choquet, reviewers, jury, supervision.",
       "chunk_index": 17,
-      "embedding": []
-    },
-    {
-      "id": "these_en.txt_chunk_18",
-      "text": "## [Sensitive info - only if asked] PhD duration and disabled-worker status\nInternal note: this information must only be provided if the user explicitly asks about the duration of the PhD, about disability, or asks to justify a duration longer than 3 years. Never mention it spontaneously. — Julien's PhD lasted 4 years and 8 months. This time beyond the usual 3 years is explained by a recognized disabled-worker status (RQTH/MDPH): an extension was granted within a disability-accommodated PhD.\nKeywords: PhD duration, how long, thesis time, why 4 years, more than 3 years, extension, disability, RQTH, MDPH, disabled worker, justify the duration.",
-      "source_file": "these_en.txt",
-      "header": "[Sensitive info - only if asked] PhD duration and disabled-worker status",
-      "keywords": "PhD duration, how long, thesis time, why 4 years, more than 3 years, extension, disability, RQTH, MDPH, disabled worker, justify the duration.",
-      "chunk_index": 18,
       "embedding": []
     },
     {
